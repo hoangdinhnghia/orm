@@ -1,0 +1,20 @@
+paths:
+  images_raw_dir: "data/images_raw"
+  images_preprocessed_dir: "output/images_prepocessed"
+  logs_dir: "output/logs"
+  debug_dir: "output/debug"
+  artifacts_dir: "output/artifacts"
+
+# là các tham số dùng chung cho tất cả các bước, có thể được ghi đè trong từng bước cụ thể nếu cần
+preprocess:
+  resize_scale: 2.0
+  contrast: 1.25
+  brightness: 10
+  denoise_light: true
+
+# các tham số riêng cho bước phát hiện nốt nhạc
+staff_detection:
+  row_black_ratio_threshold: 0.08
+  merge_y_distance: 2
+  min_line_gap: 4
+  max_line_gap: 60
